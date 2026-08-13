@@ -1,6 +1,6 @@
 # Battery screen local fallback
 
-**Fork commit:** `e4493358`
+**Fork commit:** `e7df6cc4`
 
 ## Upstream behaviour
 
@@ -17,3 +17,11 @@ The watch streams `native_heartbeat_record` analytics items over datalogging (ta
 Stored fields: `battery_soc_pct`, `battery_soc_pct_min`, `battery_voltage`, `battery_tte_s`, `battery_charge_time_ms`, `battery_discharge_duration_ms`, `battery_temp_c`, plus the component timers above and `cpu_running_pct`. The parser schema was verified field-by-field against a local PebbleOS checkout (`include/pbl/services/analytics/analytics.def`, 101 fields, record version 3).
 
 Parser unit tests include a total record-size check against the firmware's `_Static_assert` (567 bytes) plus truncation and trailing-bytes (forward-compat) cases. Memfault chunks (crash data) go to the Memfault SaaS and are out of scope.
+
+## Migration note
+
+The first installed build of this feature shipped the table as schema v10; the component
+columns landed as v11 (not folded into v10) because devices that already ran the first
+build carry the old v10 identity hash — reusing version 10 with a different hash crashes
+at startup with "Room cannot verify the data integrity". Schema `10.json` in the repo is
+deliberately the old shape so the 10→11 auto-migration can be computed for those devices.
