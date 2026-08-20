@@ -1,6 +1,6 @@
 # Battery screen local fallback
 
-**Fork commit:** `e7df6cc4`
+**Fork commits:** `e7df6cc4`, `0ca75f0b`
 
 ## Upstream behaviour
 
