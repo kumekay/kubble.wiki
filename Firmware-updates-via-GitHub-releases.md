@@ -1,6 +1,6 @@
 # Firmware updates via GitHub releases
 
-**Fork commit:** `94dd56c3` (+ follow-up fix in the same PR)
+**Fork commit:** `b5ca5842` (+ follow-up fix in the same PR)
 
 ## Upstream behaviour
 

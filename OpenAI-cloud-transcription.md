@@ -1,6 +1,6 @@
 # OpenAI cloud transcription
 
-**Fork commit:** `6ad6a20d`
+**Fork commit:** `e076f85a`
 
 ## Upstream behaviour
 
