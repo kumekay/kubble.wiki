@@ -13,5 +13,5 @@ Kubble (`kumekay/kubble`) is a personal fork of [coredevices/mobileapp](https://
 - [App rename to Kubble](App-rename)
 - [Firmware updates via GitHub releases](Firmware-updates-via-GitHub-releases)
 - [OpenAI cloud transcription](OpenAI-cloud-transcription)
-- [Version name from upstream release tag](Version-name)
+- [Version name from upstream release tag and commit ID](Version-name)
 - [Battery screen local fallback](Battery-screen-local-fallback)
