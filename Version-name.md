@@ -1,13 +1,13 @@
-# Version name from upstream timestamp
+# Version name from upstream release tag
 
-**Fork commit:** `3863749e`
+**Fork commit:** `b4393e76`
 
 ## Upstream behaviour
 
-`versionName` is `git describe` of the newest tag anywhere in the repo. The fork carries no tags, so this always yielded `"unknown"`.
+Core Devices publishes numeric release tags such as `1.10.0.2`. Android derives `versionName` from the most recent tag reachable from `HEAD`, and packs that tag into `versionCode`.
 
 ## Fork behaviour
 
-`androidApp/build.gradle.kts` now derives `versionName` as
-`<UTC commit timestamp of merge-base(HEAD, upstream/master)>+<short HEAD sha>`,
-e.g. `2026-08-12T14:03:44Z+b5ca5842`. The timestamp reflects the upstream base the fork sits on; the short sha identifies the fork tip. `versionCode` retains upstream's tag-derived numeric format.
+Kubble keeps the same upstream release tag as its app version. Fork-only commits no longer replace `versionName` with an upstream commit date and fork commit SHA.
+
+Updating the upstream base is deliberately manual: when asked to `rebase-upstream`, an agent finds the latest numeric upstream release tag, rebases the linear stack of fork-only commits onto it, verifies the result, and pushes both the rewritten fork branch and the upstream tag to `origin`. There is no scheduled fork-sync workflow because conflicts and fork-specific behaviour require review during each rebase.
