@@ -6,3 +6,4 @@
 - [OpenAI cloud transcription](OpenAI-cloud-transcription)
 - [Version name](Version-name)
 - [Battery screen fallback](Battery-screen-local-fallback)
+- [Manual upstream rebases](Upstream-rebases)

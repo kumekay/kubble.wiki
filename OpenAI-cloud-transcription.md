@@ -17,3 +17,5 @@ Replaces WisprFlow with a direct call to OpenAI's audio transcription API:
 - Unused WisprFlow auth/service DI registrations removed.
 
 Includes `OpenAITranscriptionServiceTest`.
+
+The `1.14.0.1` rebase keeps upstream's `LocalTranscriptionService` binding, model-download prompts, and timeout budgeting, while routing cloud transcription and availability checks to OpenAI. The Android recording evaluation harness retains its explicit WisprFlow backend.
