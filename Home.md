@@ -16,6 +16,7 @@ Kubble (`kumekay/kubble`) is a personal fork of [coredevices/mobileapp](https://
 - [Version name from upstream release tag and commit ID](Version-name)
 - [Battery screen local fallback](Battery-screen-local-fallback)
 
-## Maintenance
+## Configuration and maintenance
 
+- [Personal Firebase on Android](Android-Firebase)
 - [Manual upstream rebases](Upstream-rebases)
